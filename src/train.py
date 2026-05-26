@@ -248,7 +248,7 @@ Recall: {recall:.4f}
 F1-score: {f1:.4f}
 
 Confusion matrix:
-{matrix}
+{matrix} 
 
 Classification report:
 {report}
